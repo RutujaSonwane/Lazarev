@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+    color: white;
+}
+html,
+body{
+    height: 100%;
+    width:100%;
+}
+nav {
+    position: fixed;
+    /* background-color: rgb(68, 255, 0); */
+    display: flex;
+    height: 12vh;
+    align-items: flex-start;
+    width: 100%;
+    padding: 2vw 10.4vw;
+    justify-content: space-between;   /*sapce barabar hojayegii*/
+    z-index: 10;
+}
+nav h1{
+    font-size: 1.6vw;
+}
+.nav-part2{
+    display: flex;
+    gap: 2vw;
+    align-items: flex-start;
+    padding: 1vh 0;
+    position: relative;
+    z-index: 10;
+}
+.nav-part2 h4{
+    font-size: 0.73vw;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 2.6vw;
+} 
+.nav-part2 h5{
+    margin-bottom: 1vw;
+    /* background-color: red; */
+    display: none;
+    overflow: hidden;
+}
+.nav-part2 h5 span{
+    font-size: 0.77vw;
+    font-weight: 400;
+    /* transform: translateY(25px); */
+    display: inline-block;
+}
+
+nav:hover #nav-bottom{
+    height: 150%;
+    bottom: -150%;
+    background-color: black;
+}
+
+
+ nav button{
+    background-color: #4a9e59;
+    display: flex;
+    align-items: center;
+    padding: 14px 20px;
+    font-size: 0.85vw;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 50px;
+    border: none;
+ }
+nav button svg{
+    height: 0.85vw;
+    margin-left: 1.6vw;
+}
+#nav-bottom{
+    width: 79%;
+    height: 0vh;
+    position: absolute;
+    /* background-color: red;  */
+    background-color: black;
+    top: 100%;
+    z-index: 9;
+    border-bottom: 1px solid #fff;
+}
+
+
+
+
+#page1{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#page1 h1{
+    font-size:8.5vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 8.5vw;
+}
+
+#page1 h1 svg{
+    height:6vw;
+    border-radius:50%;
+    width: 6vw;
+    background-color:#4a9e59;
+}
+#page1 p{
+    text-align: center;
+    font-weight: 400;
+    margin-top: 3vh;
+}
+#page1-something {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#page1-something h4{
+    font-weight: 400;
+    font-size: 1vw;
+    text-transform: lowercase;
+    margin-top: 0.5px;
+    padding: 5px 12px;
+    border: 1px solid rgb(96, 96, 96);
+    border-radius: 50px;
+}
+
+#page1-something h4:nth-last-child(2){
+    border: none;
+    padding: 5px;   /* 2px in vid*/
+}
+#moving-div{
+    /* background-color: red; */
+    margin-top:10vh;
+    position: absolute;
+    bottom: 3%;
+    white-space: nowrap;
+    padding: 1.2vw;
+    overflow: hidden;
+    width: 44%;
+}
+#moving-div .move{
+    display: inline-block;
+    animation-name: mobe;
+    animation-duration: 9s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+#moving-div .move img{
+    height: 1vw;
+    margin: 0 1.2vw;
+}
+
+@keyframes mobe {
+    0%{
+        transform: translateX(0%);  
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+#blur-left{
+    height: 100%;
+    width: 20%;
+    background: linear-gradient(to right,black, transparent);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+#blur-right{
+    height: 100%;
+    width: 20%;
+    background: linear-gradient(to right, transparent,black);
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+}
+
+
+
+
+#page2{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
